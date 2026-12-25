@@ -44,7 +44,9 @@ li::marker{color:var(--apoio)}
 .enc time{font-weight:700;font-size:20px}
 .enc p{margin:0;color:var(--apoio)}
 .quem{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-.quem img{width:100%;height:auto;border-radius:12px;display:block}
+.quem img{width:100%;height:auto;display:block}
+.quem .retrato{max-width:380px;border-radius:50%;margin:0 auto}
+.quem .campo{max-width:340px;border-radius:12px;margin-top:24px}
 .oferta{background:var(--azul)}
 .preco{font-weight:800;font-size:56px;line-height:1;letter-spacing:-.03em;margin:0 0 18px}
 details{border-top:1px solid var(--linha);padding:16px 0}
@@ -125,11 +127,12 @@ body[data-fase-atual=aula] .acao[data-fase~=aula],body[data-fase-atual=inscricao
 </div></section>
 
 <section><div class="w quem">
-  <img src="assets/equipe-campo.webp" width="960" height="720" alt="Quatro pessoas medindo em campo aberto, com bastões e tripé de topografia junto a um mourão de cerca" loading="lazy">
+  <img class="retrato" src="assets/andre-ricartes.webp" width="640" height="640" alt="André Ricartes" loading="lazy">
   <div>
     <h2>Quem ensina</h2>
     <p>Sou André Ricartes. Estou na agrimensura desde 1988, quando comecei aos 12 anos como aprendiz de desenhista, na prancheta da empresa do meu avô.</p>
     <p>Sou tecnólogo em Big Data no Agronegócio pela FATEC Bebedouro. Na A.R. Geointeligência, trabalho com regularização de imóveis rurais, incluindo DCR e CCIR.</p>
+    <img class="campo" src="assets/equipe-campo.webp" width="960" height="720" alt="Quatro pessoas medindo em campo aberto, com bastões e tripé de topografia junto a um mourão de cerca" loading="lazy">
   </div>
 </div></section>
 
