@@ -41,7 +41,8 @@ ul{margin:0;padding-left:20px}li{margin-bottom:10px;max-width:58ch}
 li::marker{color:var(--apoio)}
 .enc{display:grid;grid-template-columns:150px 1fr;gap:8px 28px;padding:20px 0;border-top:1px solid var(--linha)}
 .enc:last-of-type{border-bottom:1px solid var(--linha)}
-.enc time{font-weight:700;font-size:20px}
+.enc time,.enc .dia{font-weight:700;font-size:20px}
+.fecho{margin-top:28px}
 .enc p{margin:0;color:var(--apoio)}
 .quem{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
 .quem img{width:100%;height:auto;display:block}
@@ -102,6 +103,16 @@ body[data-fase-atual=aula] .acao[data-fase~=aula],body[data-fase-atual=inscricao
       <li>Ler um indeferimento e preparar a nova declaração.</li>
     </ul>
   </div>
+</div></section>
+
+<section id="caso"><div class="w">
+  <h2>Um caso real: 13 dias, com um indeferimento no meio</h2>
+  <div class="enc"><b class="dia">Dia 0</b><div><h3>Envio</h3><p>Declaração de inclusão para a parte destacada de um imóvel.</p></div></div>
+  <div class="enc"><b class="dia">Dia 6</b><div><h3>Indeferida</h3><p>A matrícula já citava um código ativo no SNCR. O tipo certo era atualização.</p></div></div>
+  <div class="enc"><b class="dia">Dia 7</b><div><h3>Nova declaração</h3><p>Atualização no código que já existia, com a matrícula recente e os documentos pedidos.</p></div></div>
+  <div class="enc"><b class="dia">Dia 13</b><div><h3>CCIR emitido</h3></div></div>
+  <p class="fecho">No curso, você aprende a conferir isso antes do primeiro envio. É um caso, não um prazo: a análise depende do INCRA.</p>
+  <p class="sec">Caso da A.R. Geointeligência, com os dados do cliente preservados.</p>
 </div></section>
 
 <section id="programa"><div class="w">
